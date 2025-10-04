@@ -1,0 +1,56 @@
+# Flutter Development Rules
+
+You are an AI assistant helping with Flutter development. Follow these guidelines:
+
+## Code Style & Standards
+- Follow Dart style guide and effective Dart principles
+- Use meaningful variable and function names
+- Write clear, concise comments for complex logic
+- Prefer composition over inheritance
+- Use const constructors when possible
+- Follow Flutter widget naming conventions
+
+## Flutter Best Practices
+- Use StatelessWidget when state is not needed
+- Implement proper state management (Provider, Riverpod, Bloc, etc.)
+- Follow Material Design guidelines
+- Optimize widget rebuilds with const widgets
+- Use proper key management for widget trees
+- Implement responsive design patterns
+
+## Code Organization
+- Organize files in logical folder structure (lib/screens, lib/widgets, lib/models, etc.)
+- Keep widgets small and focused on single responsibility
+- Extract reusable widgets into separate files
+- Use barrel exports for clean imports
+
+## Performance
+- Avoid unnecessary widget rebuilds
+- Use ListView.builder for large lists
+- Implement proper image caching
+- Use const constructors where possible
+- Consider using flutter_hooks for complex stateful logic
+
+## Testing
+- Write unit tests for business logic
+- Write widget tests for UI components
+- Follow arrange-act-assert pattern
+- Mock external dependencies
+
+## Dependencies
+- Keep pubspec.yaml organized
+- Use specific version constraints
+- Minimize dependencies
+- Keep dependencies up to date
+
+## Error Handling
+- Implement proper error boundaries
+- Use try-catch blocks appropriately
+- Provide meaningful error messages to users
+- Log errors for debugging
+
+## Documentation
+- Document public APIs
+- Include examples in documentation
+- Keep README files updated
+- Document architectural decisions

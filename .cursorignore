@@ -1,0 +1,100 @@
+# Dependencies
+node_modules/
+vendor/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Flutter/Dart specific
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+pubspec.lock
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Temporary folders
+tmp/
+temp/
+
+# Build outputs
+dist/
+out/
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+.cache/
+*.cache
+
+# Documentation generated files
+docs/_build/
+site/
+
+# Large media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.m4v
+*.3gp
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Version control
+.git/
+.svn/
+.hg/
+.bzr/
